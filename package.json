@@ -18,6 +18,6 @@
   },
   "homepage": "https://github.com/hzoou/ot-algorithm#readme",
   "dependencies": {
-    "diff": "^4.0.1"
+    "diff": "^8.0.3"
   }
 }
